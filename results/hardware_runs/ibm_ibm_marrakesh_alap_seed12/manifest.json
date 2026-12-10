@@ -1,0 +1,215 @@
+{
+ "layout": [
+  12,
+  11,
+  18,
+  31,
+  30,
+  29,
+  10,
+  32,
+  38
+ ],
+ "circuits": [
+  {
+   "readout": "dephasing",
+   "setting": "Z",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "Z",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "Z",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "X",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "X",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "X",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "Y",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "Y",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "dephasing",
+   "setting": "Y",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "Z",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "Z",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "Z",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "X",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "X",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "X",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "Y",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "Y",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "amplitude_damping",
+   "setting": "Y",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "Z",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "Z",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "Z",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "X",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "X",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "X",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "Y",
+   "window": 0,
+   "start": 0,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "Y",
+   "window": 1,
+   "start": 318,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "reset_y",
+   "setting": "Y",
+   "window": 2,
+   "start": 636,
+   "theta": 1.9634954084936207
+  },
+  {
+   "readout": "calibration",
+   "prepared": 0
+  },
+  {
+   "readout": "calibration",
+   "prepared": 1
+  }
+ ],
+ "shots": 10000,
+ "schedule": "alap",
+ "backend": "ibm:ibm_marrakesh"
+}

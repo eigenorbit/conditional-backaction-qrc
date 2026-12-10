@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+
+# local caches and run logs
+results/parts/
+results/logs/
+
+# raw third-party downloads (see data/README.md)
+data/raw/

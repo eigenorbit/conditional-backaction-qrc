@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+type: software
+title: "Code of the paper: Shaping measurement back-action in online quantum reservoir computing"
+authors: &authors
+  - family-names: Domingo
+    given-names: Laia
+  - family-names: Tsurkan
+    given-names: Olga
+  - family-names: Sagingalieva
+    given-names: Asel
+repository-code: "https://github.com/eigenorbit/conditional-backaction-qrc"
+url: "https://arxiv.org/abs/2612.15267"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Shaping measurement back-action in online quantum reservoir computing"
+  authors: *authors
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.15267"
+  doi: 10.48550/arXiv.2612.15267
+  url: "https://arxiv.org/abs/2612.15267"
